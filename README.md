@@ -10,6 +10,6 @@ Heavily into music ex. Slayr, Untiljapan, Vax, NewJusa, Destroy Lonely
 
 Great things take time...
 
-https://site-4r3.pages.dev/# (still in the works)
+https://oauth.exposed/
 
 宣誓を行う
