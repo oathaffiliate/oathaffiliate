@@ -6,7 +6,7 @@ I create whatever it is that I want and post it here.
 
 My strongest tools are Fl studio, C++, Premier Pro, and Illustrator.
 
-Heavily into music ex. Slayr, Untiljapan, Vax, NewJusa, Destroy Lonely
+Heavily into music ex. Lucy Bedroque, Untiljapan, Vax, NewJusa, 2Hollis
 
 Great things take time...
 
