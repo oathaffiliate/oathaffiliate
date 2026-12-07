@@ -1,5 +1,3 @@
-## Welcome to Oath's Domain
-
 I'm Seyi (/shā/), a cybersecurity and digital forensics student at Stevenson University.
 I build tools that automate my own work, and I make music and video on the side.
 
