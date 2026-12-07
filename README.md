@@ -1,5 +1,3 @@
-this is a test
-
 ### creations
 - [vault-automations](https://github.com/oathaffiliate/vault-automations): Python scripts on Windows Task Scheduler that plan my school week from Blackboard and Outlook.
 - Recon with Wireshark: HTTP vs. HTTPS credential capture, shown live at the Stevenson Student Expo.
